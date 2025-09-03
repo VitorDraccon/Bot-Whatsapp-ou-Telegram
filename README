@@ -1,0 +1,8 @@
+#  Bot de WhatsApp Automático
+
+Este script envia mensagens automáticas via **WhatsApp Web**.
+
+##  Como usar
+1. Instale dependências:
+   ```bash
+   pip install pywhatkit
